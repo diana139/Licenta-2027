@@ -1,0 +1,9 @@
+name: assistant
+profile: assistant
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+snapshot-paths: ["snapshots"]
+test-paths: ["tests"]
+
+models:

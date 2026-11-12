@@ -1,0 +1,7 @@
+dbt-core~=1.10
+dbt-postgres~=1.9
+entsoe-py
+pandas
+psycopg[binary]
+SQLAlchemy
+python-dotenv
